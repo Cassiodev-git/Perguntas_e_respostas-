@@ -1,0 +1,25 @@
+<%- include ('../partials/cabecalho.ejs') %>
+
+    <body>
+        <%- include ('../partials/navbar.ejs') %>
+        <div class="container mt-2">
+            <div class="card-header">
+                <h4>Título:</h4>
+                <p><%= pergunta.titulo%></p>
+                <h6>Descrição:</h6>
+                <p><%= pergunta.descricao %></p>
+            </div>
+            <div class="card-body">
+                <form method="POST" action="/salvarResposta">
+                    <input type="hidden" name="idPergunta" value="<%= pergunta.id %>">
+                    <label for="resposta">
+                        Responder:
+                    </label>
+                    <textarea name="resposta" id="resposta" class="form-control" rows="4"></textarea>
+                    <button class="btn btn-success mt-2">Enviar</button>
+                    
+                </form>
+            </div>
+        </div>
+    </body>
+    <%- include ('../partials/rodape.ejs') %>

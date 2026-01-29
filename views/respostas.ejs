@@ -1,0 +1,28 @@
+<%- include ('../partials/cabecalho.ejs') %>
+
+    <body>
+        <%- include ('../partials/navbar.ejs') %>
+        <div class="container mt-2">
+            <div class="card-header">
+                <h4 class="text-center">Perguntas e Respostas</h4>
+            </div>
+            <div class="card-header">
+                <h4>Título:</h4>
+                <p><%= pergunta.titulo %></p>
+                <h4>Descrição:</h4>
+                <p><%= pergunta.descricao %></p>
+            </div>
+            <div class="card-header">
+                <h4 class="text-center">Respostas:</h4>
+            </div>
+            <% respostas.forEach(resposta =>{ %>
+                <div class="card-header">
+                    <p style="font-size: 10px;"><%= resposta.createdAt.toLocaleTimeString("pt-BR") %></p>
+                    <p><%= resposta.corpo%></p>
+                </div>
+            <% })%>
+            <a href="/" class="btn btn-primary mt-1">Voltar</a>
+        </div>
+        
+    </body>
+    <%- include ('../partials/rodape.ejs') %>

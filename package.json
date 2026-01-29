@@ -1,0 +1,20 @@
+{
+  "name": "app1",
+  "version": "1.0.0",
+  "description": "Uma plataforma de perguntas e respostas",
+  "license": "ISC",
+  "author": "CassioDev",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "mariadb": "^3.4.5",
+    "mysql2": "^3.16.2",
+    "sequelize": "^6.37.7"
+  }
+}
